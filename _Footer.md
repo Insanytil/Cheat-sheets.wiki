@@ -1,0 +1,1 @@
+Ne pas oublier la commande `man` qui permet d'avoir toutes les infos nécessaire 
