@@ -1,6 +1,6 @@
 Welcome to the Cheat-sheets wiki!
 
-**Commandes Linux Utiles**
+**A) Commandes Linux Utiles**
 1) Navigation dans le système de fichiers
 2) Gestion de fichiers et répertoires
 3) Manipulation de fichiers
@@ -10,7 +10,7 @@ Welcome to the Cheat-sheets wiki!
 7) Réseau
 8) Gestion des paquets (sur les systèmes basés sur Debian)
 
-**Outils Linux Utiles**
+**B) Outils Linux Utiles**
 1) Gestionnaires de fichiers
 2) Éditeurs de texte
 3) Surveillance des ressources système
