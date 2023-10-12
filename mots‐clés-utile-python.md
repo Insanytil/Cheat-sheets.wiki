@@ -1,1 +1,0 @@
-`raise` est un mot clé permettant de lever une exception en python
