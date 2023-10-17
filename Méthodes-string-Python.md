@@ -5,7 +5,7 @@
 * `print(longueur)  # Affiche la longueur de la chaîne`
 
 `upper():` Cette méthode convertit tous les caractères de la chaîne en majuscules.
-* `ma_chaine = "Hello, World!"
-* en_majuscules = ma_chaine.upper()
-* print(en_majuscules)  # Affiche la chaîne en majuscules`
+* `ma_chaine = "Hello, World!"`
+* `en_majuscules = ma_chaine.upper()`
+* `print(en_majuscules)  # Affiche la chaîne en majuscules`
 
