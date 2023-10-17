@@ -10,6 +10,6 @@
 
 **`join():`** Cette méthode est utilisée pour joindre les éléments d'une liste en une seule chaîne de caractères en utilisant la chaîne sur laquelle la méthode est appelée comme séparateur.
 
-**`replace():`**Cette méthode remplace toutes les occurrences d'une sous-chaîne par une autre sous-chaîne dans la chaîne d'origine.
+**`replace():`** Cette méthode remplace toutes les occurrences d'une sous-chaîne par une autre sous-chaîne dans la chaîne d'origine.
 
 
