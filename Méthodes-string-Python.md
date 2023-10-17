@@ -6,7 +6,7 @@
 
 **`strip():`** Cette méthode supprime les espaces et les caractères de saut de ligne en début et en fin de chaîne.
 
-**`split(): `** Cette méthode divise la chaîne en une liste de sous-chaînes en fonction d'un délimiteur.
+**`split():`** Cette méthode divise la chaîne en une liste de sous-chaînes en fonction d'un délimiteur.
 
 **`join():`** Cette méthode est utilisée pour joindre les éléments d'une liste en une seule chaîne de caractères en utilisant la chaîne sur laquelle la méthode est appelée comme séparateur.
 
