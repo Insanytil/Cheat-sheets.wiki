@@ -12,4 +12,4 @@
 
 **`replace():`** Cette méthode remplace toutes les occurrences d'une sous-chaîne par une autre sous-chaîne dans la chaîne d'origine.
 
-
+** sorted(resultats.items(), key=lambda item: item[1], reverse=True) ** Cette méthode permet de trié par rapport à l'objet [1] si ** reverse=True ** alors plus tri décroissant ** reverse=False ** alors tri croissant
